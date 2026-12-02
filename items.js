@@ -1,12 +1,85 @@
 window.DIGEST = {
-  updated: "2026-12-01",
+  updated: "2026-12-02",
   highlights: {
+    "2026-12-02": "今日焦点集中在开放权重模型与定制芯片性价比：Amazon发布1.1T MoE开源模型Ergo，Andrew Ng与Raschka称赞开放生态进步；Ai2发布Olmicro全开源小模型套件；SemiAnalysis指出Trainium3在每美元性能上优于GB300，并评论Jensen回归。",
     "2026-12-01": "今日焦点集中在AI安全立法与开放生态张力：Sebastian Raschka批评Anthropic《Pace the Frontier Part 2》保护模型权重与算法秘密可能抽梯子，强调开源与中国实验室贡献；Demis Hassabis支持英国首相关于人类必须保持AI控制的声明。SemiAnalysis推出终端协议OSC 7577解决agent会话持久化，并发布网络安全COVID时刻分析。Ben Bajarin指出安全治理将大幅增加推理算力需求，定制ASIC不可避免。",
     "2026-11-30": "今日焦点集中在法律任务基准与半导体周期：SemiAnalysis发布GDPx法律任务结果，无模型能可靠完成，Gemini 4 Neon部分信用领先于41.3%；同时分析Jensen回归与中国BIS规则对半导体供应链的影响，SOX已下跌43%。Simon Willison分享近6个月98%代码由AI生成但仍更辛苦的体验，探讨coding agents与Deep Blue式焦虑。",
     "2026-11-29": "今日焦点集中在多智能体安全监督与芯片互联演进：Demis Hassabis阐述“hall monitor”式AI可监控AI/SI群体确保边界；SemiAnalysis详解UCIe 4.0互联提升与HBM自定义PHY，并预告Blackwell Ultra与Rubin代际拆解。Sebastian Raschka关注Google正式推广蒸馏微调对开源生态的积极影响。",
     "2026-11-28": "今日焦点集中在推理硬件性价比与基准真实性：SemiAnalysis指出Google TPU与Amazon Trainium在InferenceX基准上相对NVIDIA实现1.5-2.5倍每美元性能优势；同时Kimi K3.1在公开Terminal-Bench领先但在私有GDPx大幅落后，凸显公开基准易过拟合风险。Karpathy称赞国家级数字孪生项目体现AI构建真实世界动态模型潜力；Ben Bajarin基于企业研究认为AI采用扩散慢于预期。"
   },
   items: [
+    {
+      date: "2026-12-02",
+      author: "Andrew Ng",
+      handle: "@AndrewYNg",
+      topic: "模型能力 & 研究",
+      title: "Amazon发布Ergo：1.1T MoE开源权重模型，55B激活参数",
+      what: "Amazon发布Ergo，一款1.1万亿参数的混合专家（MoE）开源权重模型，每token激活55B参数，专为软件工程与agentic工作流优化。可在自有硬件或Bedrock上运行，并支持微调与修改。Andrew Ng称为开放权重模型运动的重大进步，Sebastian Raschka也称赞其在前沿开源方面的快速推进。",
+      why: "大型开放MoE模型降低企业使用前沿能力的门槛，推动开源生态与自有部署选择。",
+      impact: "加速开放权重模型在企业agent与编程场景的落地，可能影响闭源模型定价与竞争格局。",
+      time: "2026-12-02 06:38",
+      url: "https://x.com/AndrewYNg/status/2127895067151225017"
+    },
+    {
+      date: "2026-12-02",
+      author: "Sebastian Raschka",
+      handle: "@rasbt",
+      topic: "模型能力 & 研究",
+      title: "Ai2发布Olmicro：全开放小型混合架构语言模型套件",
+      what: "Ai2发布Olmicro，五款全开放小型语言模型（275M–2.7B），含训练各阶段checkpoint。架构为4:1的Gated DeltaNet与全注意力混合，无位置编码，可直接扩展至64k上下文。Sebastian Raschka称为类似2026年版Pythia，适合中小算力研究。",
+      why: "全开放小模型降低研究门槛，方便学术界做架构与训练实验。",
+      impact: "推动开源研究与小型模型生态，帮助学术与独立研究者更容易做前沿架构探索。",
+      time: "2026-12-02 00:55",
+      url: "https://x.com/rasbt/status/2127808898597900493"
+    },
+    {
+      date: "2026-12-02",
+      author: "SemiAnalysis",
+      handle: "@SemiAnalysis_",
+      topic: "算力 & 硬件",
+      title: "Trainium3在PDS NL32x2架构上每美元性能约为GB300的2倍",
+      what: "SemiAnalysis指出，即使在Trainium3 PDS NL32x2双平面架构上，Trainium3的每美元性能仍约为GB300 NVL72的2倍。进一步探讨高基数ALAB Gen2交换与MAX SKU的端到端表现。",
+      why: "定制芯片在性价比上持续展现优势，影响云厂商硬件选择与推理成本。",
+      impact: "可能加速企业对定制加速器的采用，并对NVIDIA在推理市场的定价权产生压力。",
+      time: "2026-12-02 03:32",
+      url: "https://x.com/SemiAnalysis_/status/2127848241299415551"
+    },
+    {
+      date: "2026-12-02",
+      author: "SemiAnalysis",
+      handle: "@SemiAnalysis_",
+      topic: "大公司 & 商业模式",
+      title: "Jensen回归NVIDIA，称将做得更好，建议保障GeForce供应",
+      what: "SemiAnalysis报道，NVIDIA董事会在将Jensen推出11天后又将其请回，Jensen称第二次任职会做得更好。建议保障GeForce的DRAM/GDDR7供应比例并控制售价，回馈游戏用户。",
+      why: "领导人回归可能影响公司策略重心，游戏卡供应一直是NVIDIA贡献与争议点。",
+      impact: "短期可能稳定市场情绪，长期看其在游戏卡与数据中心GPU之间的资源分配决策。",
+      time: "2026-12-02 10:09",
+      url: "https://x.com/SemiAnalysis_/status/2127948267103109268"
+    },
+    {
+      date: "2026-12-02",
+      author: "Simon Willison",
+      handle: "@simonw",
+      topic: "AI应用 & 工具",
+      title: "Datasette大CSV导入功能更新，开启圣诞节目录视频演示",
+      what: "Simon Willison推出Datasette圣诞节目录，每天一个视频展示新功能。今天介绍大CSV导入支持（已测试整GB级别），并分享自己通过视频强迫练习视频制作的过程。",
+      why: "工具更新提升数据导入体验，视频形式有助于快速展示实用功能。",
+      impact: "改善数据工具用户体验，推动开源数据分析工具的可用性与普及。",
+      time: "2026-12-02 08:19",
+      url: "https://x.com/simonw/status/2127920438517116966"
+    },
+    {
+      date: "2026-12-02",
+      author: "Stratechery",
+      handle: "@stratechery",
+      topic: "大公司 & 商业模式",
+      title: "Eero Enterprise与AI软件范式：中间路径的破坏性创新",
+      what: "Ben Thompson发布新文，讨论Eero Enterprise、AI软件范式以及AI软件破坏的中间路径。探讨如何在全面破坏与保守之间找到平衡。",
+      why: "AI正在重塑软件产品逻辑，企业需要新范式来应对。",
+      impact: "影响企业软件战略与产品定位，提供对AI时代软件创新的思维框架。",
+      time: "2026-12-01 19:00",
+      url: "https://x.com/stratechery/status/2127719374374965373"
+    },
     {
       date: "2026-12-01",
       author: "Sebastian Raschka",
